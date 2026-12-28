@@ -4,7 +4,6 @@ Thanks for helping improve **GREAT (Global Resources, Ecology & Anthropogenic Tr
 
 ## Ground rules
 
-- Keep `bots/`, `youtube/`, `config/`, and `voice/` unchanged unless a change is specifically about those growth-bot materials.
 - Do not present invented numbers as UN, World Bank, Our World in Data, or other agency statistics.
 - Keep illustrative sample files in `data/sample/` clearly labeled.
 - Record source URLs, indicator codes, units, retrieval dates, and unit conversions next to any public extract.
