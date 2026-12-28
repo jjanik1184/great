@@ -1,5 +1,5 @@
 # ILLUSTRATIVE EXAMPLE DATA — not real agency statistics.
-# Invented shared affluence, intensity, and horizon parameters for demonstration and testing only.
+# Invented shared affluence, intensity, policy, and horizon parameters for demonstration and testing only.
 parameter,value,notes
 gdp_per_capita_annual_growth,0.015,Illustrative shared affluence growth rate
 co2_intensity_annual_change,-0.010,Illustrative annual change in CO2 per unit of GDP
@@ -7,3 +7,6 @@ energy_per_capita_annual_change,-0.006,Illustrative annual change in energy use 
 water_per_capita_annual_change,-0.004,Illustrative annual change in water use per person
 land_per_capita_annual_change,-0.003,Illustrative annual change in land demand per person
 horizon_years,30,Projection length in years after the baseline year
+clean_energy_transition_rate,0.008,Illustrative extra annual reduction in CO2 intensity from clean-energy transition
+technology_efficiency_annual_improvement,0.004,Illustrative extra annual reduction in energy, water, and land intensity
+urbanization_annual_shift,0.003,Illustrative annual change in urban population share

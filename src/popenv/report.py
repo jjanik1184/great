@@ -10,6 +10,8 @@ from popenv.data import StudyInputs
 from popenv.model import (
     ProjectionRow,
     aggregate_by_scenario_year,
+    aggregate_by_scenario_year_bound,
+    central_rows,
     horizon_year,
     scenario_order,
 )
@@ -35,6 +37,11 @@ CSV_FIELDS = (
     "land_use_pressure",
     "annual_population_growth_rate",
     "data_status",
+    "bound",
+    "urban_share",
+    "clean_energy_transition_rate",
+    "technology_efficiency_annual_improvement",
+    "urbanization_annual_shift",
 )
 
 
@@ -72,10 +79,12 @@ def render_summary_markdown(
     *,
     chart_paths: Sequence[Path] | None = None,
 ) -> str:
-    end_year = horizon_year(rows)
-    start_year = min(row.year for row in rows)
-    totals = aggregate_by_scenario_year(rows)
-    scenarios = scenario_order({row.scenario for row in rows})
+    plotted = central_rows(rows)
+    end_year = horizon_year(plotted)
+    start_year = min(row.year for row in plotted)
+    totals = aggregate_by_scenario_year(plotted)
+    scenarios = scenario_order({row.scenario for row in plotted})
+    bounds = sorted({row.bound for row in rows})
     lines: list[str] = [
         "# Population Growth & Environmental Impact Summary",
         "",
@@ -88,6 +97,10 @@ def render_summary_markdown(
         f"- Years: {start_year}–{end_year} ({inputs.assumptions.horizon_years}-year horizon)",
         f"- Shared affluence growth: {_pct(inputs.assumptions.gdp_per_capita_annual_growth)} per year",
         f"- Shared CO2 intensity change: {_pct(inputs.assumptions.co2_intensity_annual_change)} per year",
+        f"- Clean-energy transition rate: {_pct(inputs.assumptions.clean_energy_transition_rate)} per year",
+        f"- Technology efficiency improvement: {_pct(inputs.assumptions.technology_efficiency_annual_improvement)} per year",
+        f"- Urbanization shift: {_pct(inputs.assumptions.urbanization_annual_shift)} of population share per year",
+        f"- Sensitivity bounds: {', '.join(bounds)}",
         "",
         "## Aggregate comparison at the horizon year",
         "",
@@ -148,7 +161,7 @@ def render_summary_markdown(
         for scenario in scenarios:
             match = next(
                 row
-                for row in rows
+                for row in plotted
                 if row.region_id == region.region_id
                 and row.scenario == scenario
                 and row.year == end_year
@@ -165,12 +178,41 @@ def render_summary_markdown(
             )
         lines.append("")
 
+    if inputs.sensitivity and {"low", "high"} <= set(bounds):
+        band_totals = aggregate_by_scenario_year_bound(rows)
+        lines.extend(
+            [
+                "## Sensitivity bands at the horizon year",
+                "",
+                "Each bound applies the matching low, central, or high parameter set from `sensitivity.csv`. "
+                "The table uses the medium population scenario.",
+                "",
+                "| Bound | Population | CO2 (tonnes) | Energy (kWh) | Water (m³) | Land use (ha) |",
+                "| --- | ---: | ---: | ---: | ---: | ---: |",
+            ]
+        )
+        for bound in ("low", "central", "high"):
+            bucket = band_totals[(bound, "medium", end_year)]
+            lines.append(
+                "| {bound} | {population} | {co2} | {energy} | {water} | {land} |".format(
+                    bound=bound,
+                    population=_num(bucket["population"], 0),
+                    co2=_num(bucket["co2_tonnes"], 0),
+                    energy=_num(bucket["energy_kwh"], 0),
+                    water=_num(bucket["water_m3"], 0),
+                    land=_num(bucket["land_use_ha"], 0),
+                )
+            )
+        lines.append("")
+
     lines.extend(
         [
             "## Method notes",
             "",
             "- Impact accounting follows IPAT: Impact = Population × Affluence × Technology.",
             "- Population follows the scenario growth rate. Affluence and intensity paths are shared across scenarios unless the assumptions file is changed.",
+            "- Clean-energy transition reduces CO2 intensity. Technology efficiency reduces energy, water, and land intensity. Urbanization shifts land, energy, and water intensity using documented elasticities.",
+            "- Sensitivity bands apply combined low / central / high parameter sets. They are screening ranges, not probabilistic forecasts.",
             "- See `docs/methodology.md` for indicator definitions, equations, assumptions, and limitations.",
             "",
         ]
@@ -186,9 +228,10 @@ def render_summary_markdown(
 
 
 def format_console_summary(inputs: StudyInputs, rows: Sequence[ProjectionRow]) -> str:
-    end_year = horizon_year(rows)
-    totals = aggregate_by_scenario_year(rows)
-    scenarios = scenario_order({row.scenario for row in rows})
+    plotted = central_rows(rows)
+    end_year = horizon_year(plotted)
+    totals = aggregate_by_scenario_year(plotted)
+    scenarios = scenario_order({row.scenario for row in plotted})
     lines = [
         _provenance_paragraph(inputs),
         "",

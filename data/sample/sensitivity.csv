@@ -1,0 +1,12 @@
+# ILLUSTRATIVE EXAMPLE DATA — not real agency statistics.
+# Combined low / central / high parameter bounds for screening sensitivity bands.
+# Central values must match assumptions.csv.
+parameter,low,central,high
+gdp_per_capita_annual_growth,0.010,0.015,0.020
+co2_intensity_annual_change,-0.016,-0.010,-0.004
+energy_per_capita_annual_change,-0.010,-0.006,-0.002
+water_per_capita_annual_change,-0.007,-0.004,-0.001
+land_per_capita_annual_change,-0.006,-0.003,0.000
+clean_energy_transition_rate,0.003,0.008,0.014
+technology_efficiency_annual_improvement,0.001,0.004,0.008
+urbanization_annual_shift,0.001,0.003,0.006

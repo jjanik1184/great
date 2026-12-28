@@ -3,3 +3,8 @@ matplotlib>=3.7
 
 # Tests
 pytest>=7.0
+
+# Optional exploration extras: python -m pip install -e ".[explore]"
+# streamlit>=1.28
+# jupyter>=1.0
+# pandas>=2.0

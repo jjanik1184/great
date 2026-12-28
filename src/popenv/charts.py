@@ -5,7 +5,13 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Sequence
 
-from popenv.model import ProjectionRow, aggregate_by_scenario_year, scenario_order
+from popenv.model import (
+    ProjectionRow,
+    aggregate_by_scenario_year,
+    aggregate_by_scenario_year_bound,
+    central_rows,
+    scenario_order,
+)
 
 CHART_SPECS = (
     ("population", "Population", "Persons"),
@@ -37,9 +43,14 @@ def write_charts(rows: Sequence[ProjectionRow], output_dir: str | Path) -> list[
 
     directory = Path(output_dir)
     directory.mkdir(parents=True, exist_ok=True)
-    totals = aggregate_by_scenario_year(rows)
-    scenarios = scenario_order({row.scenario for row in rows})
-    years = sorted({row.year for row in rows})
+    plotted = central_rows(rows)
+    totals = aggregate_by_scenario_year(plotted)
+    scenarios = scenario_order({row.scenario for row in plotted})
+    years = sorted({row.year for row in plotted})
+    bounds = {row.bound for row in rows}
+    band_totals = (
+        aggregate_by_scenario_year_bound(rows) if {"low", "high"} <= bounds else None
+    )
     written: list[Path] = []
 
     for field, title, ylabel in CHART_SPECS:
@@ -47,6 +58,12 @@ def write_charts(rows: Sequence[ProjectionRow], output_dir: str | Path) -> list[
         for scenario in scenarios:
             series = [totals[(scenario, year)][field] for year in years]
             axis.plot(years, series, marker="o", markersize=3, label=scenario)
+            if band_totals is not None:
+                low = [band_totals[("low", scenario, year)][field] for year in years]
+                high = [band_totals[("high", scenario, year)][field] for year in years]
+                lower = [min(a, b) for a, b in zip(low, high)]
+                upper = [max(a, b) for a, b in zip(low, high)]
+                axis.fill_between(years, lower, upper, alpha=0.12)
         axis.set_title(f"{title} by population scenario")
         axis.set_xlabel("Year")
         axis.set_ylabel(ylabel)

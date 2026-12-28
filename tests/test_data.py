@@ -14,6 +14,8 @@ def test_sample_study_loads_and_is_marked_illustrative() -> None:
     assert len(study.regions) == 3
     assert [scenario.name for scenario in study.scenarios] == ["low", "medium", "high"]
     assert study.assumptions.horizon_years == 30
+    assert study.assumptions.clean_energy_transition_rate == 0.008
+    assert study.sensitivity is not None
     assert study.illustrative_only is True
     assert all(region.data_status == "illustrative_example" for region in study.regions)
 
@@ -95,3 +97,27 @@ def test_missing_assumption_is_rejected(tmp_path: Path) -> None:
 def test_missing_data_directory_is_rejected(tmp_path: Path) -> None:
     with pytest.raises(ValidationError, match="Data directory does not exist"):
         load_study(tmp_path / "absent")
+
+
+def test_region_specific_scenarios_load(tmp_path: Path) -> None:
+    path = tmp_path / "population_scenarios.csv"
+    path.write_text(
+        "\n".join(
+            [
+                "region_id,scenario,annual_population_growth_rate",
+                "NGA,low,0.01",
+                "NGA,medium,0.02",
+                "NGA,high,0.03",
+                "JPN,low,-0.01",
+                "JPN,medium,-0.005",
+                "JPN,high,0.0",
+            ]
+        ),
+        encoding="utf-8",
+    )
+    scenarios = load_scenarios(path)
+    assert len(scenarios) == 6
+    japan_medium = next(
+        item for item in scenarios if item.region_id == "JPN" and item.name == "medium"
+    )
+    assert japan_medium.annual_population_growth_rate == pytest.approx(-0.005)
