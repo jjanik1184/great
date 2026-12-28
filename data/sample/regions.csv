@@ -1,7 +1,7 @@
 # ILLUSTRATIVE EXAMPLE DATA — not real agency statistics.
 # Invented figures for pipeline demonstration and testing only.
 # Do not cite these values as UN, World Bank, Our World in Data, or other official numbers.
-region_id,region_name,base_year,population,gdp_per_capita,co2_tonnes_per_gdp,energy_kwh_per_capita,water_m3_per_capita,land_ha_per_capita,land_area_km2,data_status
-ILL-N,Northreach (illustrative),2020,12000000,18000,0.00040,8000,400,0.50,200000,illustrative_example
-ILL-M,Midvale (illustrative),2020,8000000,12000,0.00055,5000,350,0.70,150000,illustrative_example
-ILL-S,Southmere (illustrative),2020,5000000,7000,0.00070,3000,300,0.90,120000,illustrative_example
+region_id,region_name,base_year,population,gdp_per_capita,co2_tonnes_per_gdp,energy_kwh_per_capita,water_m3_per_capita,land_ha_per_capita,land_area_km2,urban_share,data_status
+ILL-N,Northreach (illustrative),2020,12000000,18000,0.00040,8000,400,0.50,200000,0.72,illustrative_example
+ILL-M,Midvale (illustrative),2020,8000000,12000,0.00055,5000,350,0.70,150000,0.55,illustrative_example
+ILL-S,Southmere (illustrative),2020,5000000,7000,0.00070,3000,300,0.90,120000,0.38,illustrative_example

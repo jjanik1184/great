@@ -21,3 +21,8 @@ htmlcov/
 
 # Pipeline outputs
 outputs/
+
+# Notebooks and local app state
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+

@@ -1,6 +1,6 @@
 # Methodology
 
-This note describes the analytical framework used by the Population Growth & Environmental Impact Study pipeline. The goal is a transparent, reproducible bridge between demographic trajectories and a small set of environmental pressure indicators.
+This note describes the analytical framework used by **GREAT (Global Resources, Ecology & Anthropogenic Trends)**. The implementation package is `popenv`. The goal is a transparent, reproducible bridge between demographic trajectories and a small set of environmental pressure indicators.
 
 The sample inputs shipped in `data/sample/` are **illustrative example data**. They exist so the pipeline can be run and tested without downloading external files. They are not United Nations, World Bank, Our World in Data, or other agency figures.
 
@@ -82,7 +82,7 @@ Each scenario supplies a constant annual growth rate `g_P`. Population in year `
 P(t) = P(0) × (1 + g_P) ^ t
 ```
 
-The same rate is applied to every region in a given scenario. That is a simplifying assumption. Real UN World Population Prospects variants differ by country, age structure, fertility, mortality, and migration. Those details can be introduced later by replacing the constant-rate projector with a cohort or country-specific path, while keeping the same indicator accounting.
+The sample file applies the same rate to every region in a given scenario. A public extract may instead supply `region_id` on each scenario row so Nigeria, Sub-Saharan Africa, and Japan keep their own implied rates. Real UN World Population Prospects variants still differ by age structure, fertility, mortality, and migration. The constant-rate projector is a screening device, not a cohort model.
 
 Affluence and technology paths are **shared** across the three population scenarios in the default configuration:
 
@@ -97,6 +97,40 @@ l(t)     = l(0) × (1 + g_l) ^ t     # land per capita
 A negative intensity rate represents improvement (less impact per person or per unit of GDP). Rates must be greater than `-1` so that the compound factor stays positive.
 
 The projection horizon is a whole number of years after each region's `base_year`. Output includes the baseline year (`t = 0`) through `base_year + horizon_years`.
+
+## Policy levers
+
+Three optional assumption parameters overlay the shared intensity paths. Missing values default to zero, which recovers the original IPAT paths.
+
+**Clean-energy transition.** `clean_energy_transition_rate` is an extra annual fractional reduction in CO2 intensity:
+
+```
+T_CO2(t) = T_CO2(0) × (1 + g_T,CO2)^t × (1 − r_clean)^t
+```
+
+The rate must be at least 0 and less than 1. Total energy demand is unchanged by this lever; only the CO2 technology term moves.
+
+**Technology efficiency.** `technology_efficiency_annual_improvement` is an extra annual fractional reduction in energy, water, and land intensity per person:
+
+```
+e(t) = e_trend(t) × (1 − r_eff)^t
+```
+
+and likewise for water and land per person.
+
+**Urbanization shift.** `urbanization_annual_shift` changes urban population share by a constant amount each year, clamped to `[0, 1]`. Relative to the baseline share, the model applies documented screening elasticities:
+
+- land per person: `−0.40` per unit change in urban share
+- energy per person: `+0.15`
+- water per person: `+0.10`
+
+If `urban_share` is missing from `regions.csv`, the baseline share defaults to `0.5`. These elasticities are transparent teaching parameters, not estimated behavioural responses.
+
+## Sensitivity bands
+
+An optional `sensitivity.csv` supplies `low`, `central`, and `high` values for the shared assumption and policy parameters. Central values must match `assumptions.csv`. When the file is present, the CLI writes three combined bounds: every listed parameter at its low value, every parameter at its central value, and every parameter at its high value.
+
+These bands are screening ranges. They are not probabilistic forecasts, and they do not vary one parameter at a time. Charts shade the interval between the low and high aggregate paths.
 
 ## Indicator definitions
 
@@ -128,13 +162,13 @@ One row per region at a baseline year. Required columns:
 - `energy_kwh_per_capita`, `water_m3_per_capita`, `land_ha_per_capita`
 - `land_area_km2`
 
-Optional column: `data_status`. Sample rows use `illustrative_example`.
+Optional columns: `data_status`, `urban_share` (0 to 1). Sample rows use `illustrative_example`.
 
 ### Population scenarios (`population_scenarios.csv`)
 
 Required columns: `scenario`, `annual_population_growth_rate`. Optional: `description`.
 
-The file must contain `low`, `medium`, and `high`.
+The file must contain `low`, `medium`, and `high`. An optional `region_id` column supplies geography-specific rates. If any row has a `region_id`, every region in `regions.csv` must have all three scenarios.
 
 ### Shared assumptions (`assumptions.csv`)
 
@@ -147,7 +181,17 @@ A two-column (plus notes) parameter table. Required parameters:
 - `land_per_capita_annual_change`
 - `horizon_years`
 
+Optional policy parameters, defaulting to 0 when omitted:
+
+- `clean_energy_transition_rate`
+- `technology_efficiency_annual_improvement`
+- `urbanization_annual_shift`
+
 Lines that are blank or start with `#` are ignored so files can carry provenance comments.
+
+### Sensitivity bounds (`sensitivity.csv`, optional)
+
+Required columns: `parameter`, `low`, `central`, `high`. Central values must match the loaded assumptions.
 
 ## Validation rules
 
@@ -197,7 +241,7 @@ The CSV schema is intentionally small so public extracts can be reshaped into it
 - **World Bank Open Data** for GDP per capita and, where available, related development indicators.
 - **Our World in Data** for CO2, energy, and related environmental series that can be converted into per-capita or per-GDP intensities.
 
-Document the download date, indicator codes, units, and any unit conversions next to the derived CSV files. Keep illustrative sample files separate from agency extracts.
+`python -m popenv fetch` downloads or imports those sources, writes `metadata.json` with URLs, indicator codes, and the retrieval timestamp, and can build a study directory for contrasting geographies. Document the download date, indicator codes, units, and any unit conversions next to the derived CSV files. Keep illustrative sample files separate from agency extracts.
 
 ## Reproducibility
 
@@ -207,4 +251,4 @@ A run is fully determined by the three CSV inputs, the package version, and the 
 - `summary.md` — horizon comparison tables and provenance notes
 - `charts/` — PNG figures when matplotlib is installed
 
-Automated tests check validation failures, compound-growth arithmetic, the IPAT identity, scenario ordering, and CLI outputs.
+Automated tests check validation failures, compound-growth arithmetic, the IPAT identity, scenario ordering, policy levers, sensitivity bounds, mocked public-data fetchers, and CLI outputs.

@@ -1,0 +1,9 @@
+parameter,low,central,high
+gdp_per_capita_annual_growth,0.008,0.015,0.022
+co2_intensity_annual_change,-0.016,-0.01,-0.004
+energy_per_capita_annual_change,-0.008,-0.004,0.0
+water_per_capita_annual_change,-0.005,-0.002,0.001
+land_per_capita_annual_change,-0.005,-0.002,0.001
+clean_energy_transition_rate,0.003,0.008,0.014
+technology_efficiency_annual_improvement,0.001,0.003,0.006
+urbanization_annual_shift,0.001,0.004,0.007

@@ -1,0 +1,190 @@
+{
+  "baseline_year": 2024,
+  "conversion_notes": [
+    {
+      "baseline_year": 2024,
+      "conversions": {
+        "co2_tonnes": "EN.GHG.CO2.MT.CE.AR5 \u00d7 1e6",
+        "co2_tonnes_per_gdp": "CO2 tonnes / (population \u00d7 GDP per capita)",
+        "energy_kwh_per_capita": "EG.USE.PCAP.KG.OE \u00d7 11.63",
+        "land_ha_per_capita": "AG.LND.AGRI.K2 \u00d7 100 / population",
+        "urban_share": "SP.URB.TOTL.IN.ZS / 100",
+        "water_m3_per_capita": "ER.H2O.FWTL.K3 \u00d7 1e9 / population"
+      },
+      "indicator_years": {
+        "AG.LND.AGRI.K2": 2024,
+        "AG.LND.TOTL.K2": 2024,
+        "EG.USE.PCAP.KG.OE": 2024,
+        "EN.GHG.CO2.MT.CE.AR5": 2024,
+        "ER.H2O.FWTL.K3": 2022,
+        "NY.GDP.PCAP.CD": 2024,
+        "SP.POP.TOTL": 2024,
+        "SP.URB.TOTL.IN.ZS": 2024
+      },
+      "region_id": "NGA"
+    },
+    {
+      "baseline_year": 2024,
+      "conversions": {
+        "co2_tonnes": "EN.GHG.CO2.MT.CE.AR5 \u00d7 1e6",
+        "co2_tonnes_per_gdp": "CO2 tonnes / (population \u00d7 GDP per capita)",
+        "energy_kwh_per_capita": "EG.USE.PCAP.KG.OE \u00d7 11.63",
+        "land_ha_per_capita": "AG.LND.AGRI.K2 \u00d7 100 / population",
+        "urban_share": "SP.URB.TOTL.IN.ZS / 100",
+        "water_m3_per_capita": "ER.H2O.FWTL.K3 \u00d7 1e9 / population"
+      },
+      "indicator_years": {
+        "AG.LND.AGRI.K2": 2023,
+        "AG.LND.TOTL.K2": 2023,
+        "EG.USE.PCAP.KG.OE": 2024,
+        "EN.GHG.CO2.MT.CE.AR5": 2024,
+        "ER.H2O.FWTL.K3": 2022,
+        "NY.GDP.PCAP.CD": 2024,
+        "SP.POP.TOTL": 2024,
+        "SP.URB.TOTL.IN.ZS": 2024
+      },
+      "region_id": "SSF"
+    },
+    {
+      "baseline_year": 2024,
+      "conversions": {
+        "co2_tonnes": "EN.GHG.CO2.MT.CE.AR5 \u00d7 1e6",
+        "co2_tonnes_per_gdp": "CO2 tonnes / (population \u00d7 GDP per capita)",
+        "energy_kwh_per_capita": "EG.USE.PCAP.KG.OE \u00d7 11.63",
+        "land_ha_per_capita": "AG.LND.AGRI.K2 \u00d7 100 / population",
+        "urban_share": "SP.URB.TOTL.IN.ZS / 100",
+        "water_m3_per_capita": "ER.H2O.FWTL.K3 \u00d7 1e9 / population"
+      },
+      "indicator_years": {
+        "AG.LND.AGRI.K2": 2024,
+        "AG.LND.TOTL.K2": 2024,
+        "EG.USE.PCAP.KG.OE": 2024,
+        "EN.GHG.CO2.MT.CE.AR5": 2024,
+        "ER.H2O.FWTL.K3": 2022,
+        "NY.GDP.PCAP.CD": 2024,
+        "SP.POP.TOTL": 2024,
+        "SP.URB.TOTL.IN.ZS": 2024
+      },
+      "region_id": "JPN"
+    }
+  ],
+  "dataset": "contrast geographies for the population-environment study",
+  "geographies": [
+    {
+      "code": "NGA",
+      "name": "Nigeria",
+      "role": "high-growth country"
+    },
+    {
+      "code": "SSF",
+      "name": "Sub-Saharan Africa",
+      "role": "high-growth region"
+    },
+    {
+      "code": "JPN",
+      "name": "Japan",
+      "role": "aging and stabilizing country"
+    }
+  ],
+  "horizon_years": 30,
+  "notes": [
+    "Region baselines are derived from World Bank Open Data indicator series.",
+    "Low / medium / high population growth rates are implied CAGRs from UN WPP 2024 Low, Medium, and High variant totals when that file is imported.",
+    "Shared affluence, intensity, and policy rates in assumptions.csv are explicit scenario parameters, not agency forecasts.",
+    "Our World in Data extracts are stored for cross-checking CO2 and energy series."
+  ],
+  "owid": {
+    "co2_rows": 552,
+    "co2_url": "https://raw.githubusercontent.com/owid/co2-data/master/owid-co2-data.csv",
+    "energy_rows": 252,
+    "energy_url": "https://raw.githubusercontent.com/owid/energy-data/master/owid-energy-data.csv",
+    "retrieved_at": "2026-12-28T11:39:21+00:00"
+  },
+  "retrieved_at": "2026-12-28T11:39:22+00:00",
+  "un_wpp": {
+    "countries": [
+      "NGA",
+      "SSF",
+      "JPN",
+      "Nigeria",
+      "Sub-Saharan Africa",
+      "Japan"
+    ],
+    "population_unit_imported": "persons",
+    "population_unit_in_source": "thousands of persons",
+    "retrieved_at": "2026-12-28T11:39:21+00:00",
+    "row_count": 915,
+    "source": "UN World Population Prospects 2024",
+    "url": "https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_TotalPopulationBySex.csv.gz",
+    "variants": [
+      "Low",
+      "Medium",
+      "High"
+    ]
+  },
+  "world_bank": {
+    "countries": [
+      "NGA",
+      "SSF",
+      "JPN"
+    ],
+    "end_year": 2024,
+    "indicator_details": {
+      "AG.LND.AGRI.K2": {
+        "name": "Agricultural land",
+        "unit": "sq. km"
+      },
+      "AG.LND.TOTL.K2": {
+        "name": "Land area",
+        "unit": "sq. km"
+      },
+      "EG.USE.PCAP.KG.OE": {
+        "name": "Energy use (kg of oil equivalent per capita)",
+        "unit": "kg oil equivalent per person"
+      },
+      "EN.GHG.CO2.MT.CE.AR5": {
+        "name": "Carbon dioxide (CO2) emissions (total) excluding LULUCF",
+        "unit": "Mt CO2e"
+      },
+      "ER.H2O.FWTL.K3": {
+        "name": "Annual freshwater withdrawals, total",
+        "unit": "billion cubic metres"
+      },
+      "NY.GDP.PCAP.CD": {
+        "name": "GDP per capita (current US$)",
+        "unit": "current US$ per person"
+      },
+      "SP.POP.TOTL": {
+        "name": "Population, total",
+        "unit": "persons"
+      },
+      "SP.URB.TOTL.IN.ZS": {
+        "name": "Urban population (% of total population)",
+        "unit": "percent"
+      }
+    },
+    "indicators": [
+      "SP.POP.TOTL",
+      "NY.GDP.PCAP.CD",
+      "EN.GHG.CO2.MT.CE.AR5",
+      "EG.USE.PCAP.KG.OE",
+      "ER.H2O.FWTL.K3",
+      "AG.LND.TOTL.K2",
+      "AG.LND.AGRI.K2",
+      "SP.URB.TOTL.IN.ZS"
+    ],
+    "retrieved_at": "2026-12-28T11:39:18+00:00",
+    "source": "World Bank Open Data",
+    "start_year": 2010,
+    "urls": [
+      "https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1",
+      "https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1",
+      "https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1",
+      "https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1",
+      "https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/ER.H2O.FWTL.K3?format=json&date=2010:2024&per_page=20000&page=1",
+      "https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1",
+      "https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1",
+      "https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1"
+    ]
+  }
+}

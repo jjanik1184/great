@@ -1,0 +1,349 @@
+geography,geography_name,year,indicator,value,source,source_url
+JPN,Japan,2024,SP.POP.TOTL,123975371.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2023,SP.POP.TOTL,124516650.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2022,SP.POP.TOTL,125124989.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2021,SP.POP.TOTL,125681593.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2020,SP.POP.TOTL,126261000.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2019,SP.POP.TOTL,126633000.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2018,SP.POP.TOTL,126811000.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2017,SP.POP.TOTL,126972000.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2016,SP.POP.TOTL,127076000.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2015,SP.POP.TOTL,127141000.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2014,SP.POP.TOTL,127276000.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2013,SP.POP.TOTL,127445000.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2012,SP.POP.TOTL,127629000.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2011,SP.POP.TOTL,127833000.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2010,SP.POP.TOTL,128070000.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2024,SP.POP.TOTL,232679478.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2023,SP.POP.TOTL,227882945.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2022,SP.POP.TOTL,223150896.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2021,SP.POP.TOTL,218529286.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2020,SP.POP.TOTL,213996181.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2019,SP.POP.TOTL,209485641.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2018,SP.POP.TOTL,204938755.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2017,SP.POP.TOTL,200254579.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2016,SP.POP.TOTL,195443700.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2015,SP.POP.TOTL,190671878.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2014,SP.POP.TOTL,185896915.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2013,SP.POP.TOTL,181049443.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2012,SP.POP.TOTL,176200625.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2011,SP.POP.TOTL,171379598.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2010,SP.POP.TOTL,166642886.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2024,SP.POP.TOTL,1289936286.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2023,SP.POP.TOTL,1258809472.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2022,SP.POP.TOTL,1228187451.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2021,SP.POP.TOTL,1198069722.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2020,SP.POP.TOTL,1168133785.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2019,SP.POP.TOTL,1138472475.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2018,SP.POP.TOTL,1109196428.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2017,SP.POP.TOTL,1080208893.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2016,SP.POP.TOTL,1052166739.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2015,SP.POP.TOTL,1024659421.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2014,SP.POP.TOTL,997426231.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2013,SP.POP.TOTL,970746312.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2012,SP.POP.TOTL,944523292.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2011,SP.POP.TOTL,919112234.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2010,SP.POP.TOTL,894259855.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.POP.TOTL?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2024,NY.GDP.PCAP.CD,33797.1014287876,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2023,NY.GDP.PCAP.CD,35215.003535366,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2022,NY.GDP.PCAP.CD,35548.2645222433,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2021,NY.GDP.PCAP.CD,41580.739040705,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2020,NY.GDP.PCAP.CD,41098.9739004553,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2019,NY.GDP.PCAP.CD,41424.8655601543,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2018,NY.GDP.PCAP.CD,40645.478086519,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2017,NY.GDP.PCAP.CD,39679.8635262948,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2016,NY.GDP.PCAP.CD,40214.9688631562,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2015,NY.GDP.PCAP.CD,35664.6446110613,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2014,NY.GDP.PCAP.CD,39172.8471161948,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2013,NY.GDP.PCAP.CD,41369.1948479498,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2012,NY.GDP.PCAP.CD,49626.6830327571,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2011,NY.GDP.PCAP.CD,49122.077634247,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2010,NY.GDP.PCAP.CD,45378.1378109399,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2024,NY.GDP.PCAP.CD,1084.16041805058,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2023,NY.GDP.PCAP.CD,2138.76383718757,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2022,NY.GDP.PCAP.CD,2899.16047469267,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2021,NY.GDP.PCAP.CD,2787.48779220991,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2020,NY.GDP.PCAP.CD,2797.184580679,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2019,NY.GDP.PCAP.CD,3189.81286496183,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2018,NY.GDP.PCAP.CD,2057.87944554011,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2017,NY.GDP.PCAP.CD,1876.34027111773,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2016,NY.GDP.PCAP.CD,2070.4127339595,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2015,NY.GDP.PCAP.CD,2585.73360671797,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2014,NY.GDP.PCAP.CD,3088.72131316169,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2013,NY.GDP.PCAP.CD,2872.79083379398,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2012,NY.GDP.PCAP.CD,2633.19734671361,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2011,NY.GDP.PCAP.CD,2418.41316975875,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2010,NY.GDP.PCAP.CD,2202.25672957344,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2024,NY.GDP.PCAP.CD,1584.45390443288,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2023,NY.GDP.PCAP.CD,1721.27835367911,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2022,NY.GDP.PCAP.CD,1901.12018029294,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2021,NY.GDP.PCAP.CD,1818.74209725983,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2020,NY.GDP.PCAP.CD,1657.51612292008,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2019,NY.GDP.PCAP.CD,1826.02687728672,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2018,NY.GDP.PCAP.CD,1649.28019499703,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2017,NY.GDP.PCAP.CD,1562.06935220375,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2016,NY.GDP.PCAP.CD,1467.09930873582,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2015,NY.GDP.PCAP.CD,1658.47392691823,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2014,NY.GDP.PCAP.CD,1921.14877753525,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2013,NY.GDP.PCAP.CD,1890.05232099344,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2012,NY.GDP.PCAP.CD,1828.11441089568,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2011,NY.GDP.PCAP.CD,1804.93133763964,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2010,NY.GDP.PCAP.CD,1651.45218547333,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/NY.GDP.PCAP.CD?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2024,EN.GHG.CO2.MT.CE.AR5,972.267,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2023,EN.GHG.CO2.MT.CE.AR5,1002.4382,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2022,EN.GHG.CO2.MT.CE.AR5,1050.5032,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2021,EN.GHG.CO2.MT.CE.AR5,1080.206,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2020,EN.GHG.CO2.MT.CE.AR5,1060.2269,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2019,EN.GHG.CO2.MT.CE.AR5,1123.813,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2018,EN.GHG.CO2.MT.CE.AR5,1163.1278,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2017,EN.GHG.CO2.MT.CE.AR5,1212.9423,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2016,EN.GHG.CO2.MT.CE.AR5,1228.6537,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2015,EN.GHG.CO2.MT.CE.AR5,1232.5762,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2014,EN.GHG.CO2.MT.CE.AR5,1273.5698,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2013,EN.GHG.CO2.MT.CE.AR5,1323.4899,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2012,EN.GHG.CO2.MT.CE.AR5,1308.4016,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2011,EN.GHG.CO2.MT.CE.AR5,1269.8897,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2010,EN.GHG.CO2.MT.CE.AR5,1217.0641,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2024,EN.GHG.CO2.MT.CE.AR5,131.9101,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2023,EN.GHG.CO2.MT.CE.AR5,125.8687,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2022,EN.GHG.CO2.MT.CE.AR5,129.0417,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2021,EN.GHG.CO2.MT.CE.AR5,130.9005,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2020,EN.GHG.CO2.MT.CE.AR5,118.9178,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2019,EN.GHG.CO2.MT.CE.AR5,126.1061,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2018,EN.GHG.CO2.MT.CE.AR5,121.4082,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2017,EN.GHG.CO2.MT.CE.AR5,116.0398,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2016,EN.GHG.CO2.MT.CE.AR5,123.4796,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2015,EN.GHG.CO2.MT.CE.AR5,118.4539,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2014,EN.GHG.CO2.MT.CE.AR5,122.7261,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2013,EN.GHG.CO2.MT.CE.AR5,114.6095,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2012,EN.GHG.CO2.MT.CE.AR5,102.2558,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2011,EN.GHG.CO2.MT.CE.AR5,104.0217,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2010,EN.GHG.CO2.MT.CE.AR5,94.4036,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2024,EN.GHG.CO2.MT.CE.AR5,896.3403,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2023,EN.GHG.CO2.MT.CE.AR5,871.0129,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2022,EN.GHG.CO2.MT.CE.AR5,877.941,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2021,EN.GHG.CO2.MT.CE.AR5,887.1836,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2020,EN.GHG.CO2.MT.CE.AR5,850.2098,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2019,EN.GHG.CO2.MT.CE.AR5,894.5011,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2018,EN.GHG.CO2.MT.CE.AR5,875.7078,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2017,EN.GHG.CO2.MT.CE.AR5,854.0913,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2016,EN.GHG.CO2.MT.CE.AR5,848.5311,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2015,EN.GHG.CO2.MT.CE.AR5,833.320399999999,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2014,EN.GHG.CO2.MT.CE.AR5,844.0213,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2013,EN.GHG.CO2.MT.CE.AR5,810.8471,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2012,EN.GHG.CO2.MT.CE.AR5,769.5296,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2011,EN.GHG.CO2.MT.CE.AR5,746.3099,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2010,EN.GHG.CO2.MT.CE.AR5,742.4286,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2024,EG.USE.PCAP.KG.OE,3004.22677482281,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2023,EG.USE.PCAP.KG.OE,3039.42131624118,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2022,EG.USE.PCAP.KG.OE,3131.28152865682,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2021,EG.USE.PCAP.KG.OE,3196.3517560688,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2020,EG.USE.PCAP.KG.OE,3046.80562290806,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2019,EG.USE.PCAP.KG.OE,3261.63496121828,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2018,EG.USE.PCAP.KG.OE,3343.1044172377,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2017,EG.USE.PCAP.KG.OE,3391.03724689462,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2016,EG.USE.PCAP.KG.OE,3370.8877963853,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2015,EG.USE.PCAP.KG.OE,3400.59271053608,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2014,EG.USE.PCAP.KG.OE,3445.81632921551,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2013,EG.USE.PCAP.KG.OE,3567.33780517627,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2012,EG.USE.PCAP.KG.OE,3536.70253450885,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2011,EG.USE.PCAP.KG.OE,3620.18019068219,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2010,EG.USE.PCAP.KG.OE,3900.21212768124,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2024,EG.USE.PCAP.KG.OE,317.317463122234,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2023,EG.USE.PCAP.KG.OE,320.931033630881,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2022,EG.USE.PCAP.KG.OE,334.100344587851,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2021,EG.USE.PCAP.KG.OE,334.330152839244,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2020,EG.USE.PCAP.KG.OE,324.337644569667,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2019,EG.USE.PCAP.KG.OE,331.054210384012,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2018,EG.USE.PCAP.KG.OE,300.460849477088,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2017,EG.USE.PCAP.KG.OE,316.733904656512,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2016,EG.USE.PCAP.KG.OE,331.489195718163,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2015,EG.USE.PCAP.KG.OE,320.317164460589,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2014,EG.USE.PCAP.KG.OE,349.237811590683,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2013,EG.USE.PCAP.KG.OE,351.718781805646,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2012,EG.USE.PCAP.KG.OE,357.338084625584,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2011,EG.USE.PCAP.KG.OE,376.552072943772,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2010,EG.USE.PCAP.KG.OE,335.074608295017,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2024,EG.USE.PCAP.KG.OE,476.490872446249,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2023,EG.USE.PCAP.KG.OE,480.984440978947,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2022,EG.USE.PCAP.KG.OE,485.158994819805,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2021,EG.USE.PCAP.KG.OE,490.9526425448,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2020,EG.USE.PCAP.KG.OE,480.626285037624,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2019,EG.USE.PCAP.KG.OE,494.465709701615,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2018,EG.USE.PCAP.KG.OE,485.381409859474,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2017,EG.USE.PCAP.KG.OE,497.029530117223,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2016,EG.USE.PCAP.KG.OE,506.482120923599,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2015,EG.USE.PCAP.KG.OE,504.611570227973,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2014,EG.USE.PCAP.KG.OE,519.020158237309,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2013,EG.USE.PCAP.KG.OE,515.174408436991,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2012,EG.USE.PCAP.KG.OE,512.830622415208,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2011,EG.USE.PCAP.KG.OE,528.28812955077,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2010,EG.USE.PCAP.KG.OE,514.656278482879,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/EG.USE.PCAP.KG.OE?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2022,ER.H2O.FWTL.K3,79.7,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/ER.H2O.FWTL.K3?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2021,ER.H2O.FWTL.K3,79.7,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/ER.H2O.FWTL.K3?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2020,ER.H2O.FWTL.K3,79.7,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/ER.H2O.FWTL.K3?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2019,ER.H2O.FWTL.K3,78.4,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/ER.H2O.FWTL.K3?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2018,ER.H2O.FWTL.K3,79.1,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/ER.H2O.FWTL.K3?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2017,ER.H2O.FWTL.K3,79.3,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/ER.H2O.FWTL.K3?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2016,ER.H2O.FWTL.K3,79.7,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/ER.H2O.FWTL.K3?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2015,ER.H2O.FWTL.K3,79.91742857,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/ER.H2O.FWTL.K3?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2014,ER.H2O.FWTL.K3,80.13485714,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/ER.H2O.FWTL.K3?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2013,ER.H2O.FWTL.K3,80.35228571,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/ER.H2O.FWTL.K3?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2012,ER.H2O.FWTL.K3,80.56971429,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/ER.H2O.FWTL.K3?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2011,ER.H2O.FWTL.K3,80.78714286,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/ER.H2O.FWTL.K3?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2010,ER.H2O.FWTL.K3,81.00457143,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/ER.H2O.FWTL.K3?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2022,ER.H2O.FWTL.K3,12.472,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/ER.H2O.FWTL.K3?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2021,ER.H2O.FWTL.K3,12.472,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/ER.H2O.FWTL.K3?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2020,ER.H2O.FWTL.K3,12.472,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/ER.H2O.FWTL.K3?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2019,ER.H2O.FWTL.K3,12.472,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/ER.H2O.FWTL.K3?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2018,ER.H2O.FWTL.K3,12.472,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/ER.H2O.FWTL.K3?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2017,ER.H2O.FWTL.K3,12.472,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/ER.H2O.FWTL.K3?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2016,ER.H2O.FWTL.K3,12.472,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/ER.H2O.FWTL.K3?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2015,ER.H2O.FWTL.K3,12.472,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/ER.H2O.FWTL.K3?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2014,ER.H2O.FWTL.K3,12.472,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/ER.H2O.FWTL.K3?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2013,ER.H2O.FWTL.K3,12.472,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/ER.H2O.FWTL.K3?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2012,ER.H2O.FWTL.K3,12.472,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/ER.H2O.FWTL.K3?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2011,ER.H2O.FWTL.K3,12.472,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/ER.H2O.FWTL.K3?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2010,ER.H2O.FWTL.K3,12.472,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/ER.H2O.FWTL.K3?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2022,ER.H2O.FWTL.K3,132.536547641,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/ER.H2O.FWTL.K3?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2021,ER.H2O.FWTL.K3,132.301394703,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/ER.H2O.FWTL.K3?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2020,ER.H2O.FWTL.K3,131.762793298,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/ER.H2O.FWTL.K3?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2019,ER.H2O.FWTL.K3,130.698027924,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/ER.H2O.FWTL.K3?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2018,ER.H2O.FWTL.K3,129.643258507,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/ER.H2O.FWTL.K3?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2017,ER.H2O.FWTL.K3,127.510260364,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/ER.H2O.FWTL.K3?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2016,ER.H2O.FWTL.K3,127.357157237,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/ER.H2O.FWTL.K3?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2015,ER.H2O.FWTL.K3,125.789738625,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/ER.H2O.FWTL.K3?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2014,ER.H2O.FWTL.K3,122.996326094,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/ER.H2O.FWTL.K3?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2024,AG.LND.TOTL.K2,364500.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2023,AG.LND.TOTL.K2,364500.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2022,AG.LND.TOTL.K2,364500.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2021,AG.LND.TOTL.K2,364500.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2020,AG.LND.TOTL.K2,364500.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2019,AG.LND.TOTL.K2,364500.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2018,AG.LND.TOTL.K2,364500.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2017,AG.LND.TOTL.K2,364500.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2016,AG.LND.TOTL.K2,364500.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2015,AG.LND.TOTL.K2,364500.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2014,AG.LND.TOTL.K2,364500.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2013,AG.LND.TOTL.K2,364500.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2012,AG.LND.TOTL.K2,364500.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2011,AG.LND.TOTL.K2,364500.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2010,AG.LND.TOTL.K2,364500.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2024,AG.LND.TOTL.K2,910770.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2023,AG.LND.TOTL.K2,910770.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2022,AG.LND.TOTL.K2,910770.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2021,AG.LND.TOTL.K2,910770.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2020,AG.LND.TOTL.K2,910770.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2019,AG.LND.TOTL.K2,910770.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2018,AG.LND.TOTL.K2,910770.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2017,AG.LND.TOTL.K2,910770.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2016,AG.LND.TOTL.K2,910770.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2015,AG.LND.TOTL.K2,910770.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2014,AG.LND.TOTL.K2,910770.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2013,AG.LND.TOTL.K2,910770.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2012,AG.LND.TOTL.K2,910770.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2011,AG.LND.TOTL.K2,910770.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2010,AG.LND.TOTL.K2,910770.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2023,AG.LND.TOTL.K2,23902664.3,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2022,AG.LND.TOTL.K2,23902664.3,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2021,AG.LND.TOTL.K2,23902671.1,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2020,AG.LND.TOTL.K2,23902596.529,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2019,AG.LND.TOTL.K2,23900682.696,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2018,AG.LND.TOTL.K2,23898721.314,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2017,AG.LND.TOTL.K2,23896750.183,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2016,AG.LND.TOTL.K2,23894806.059,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2015,AG.LND.TOTL.K2,23892842.225,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2014,AG.LND.TOTL.K2,23890832.485,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2013,AG.LND.TOTL.K2,23890879.378,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2012,AG.LND.TOTL.K2,23890917.22,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2011,AG.LND.TOTL.K2,21390987.089,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2010,AG.LND.TOTL.K2,21390737.103,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.TOTL.K2?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2024,AG.LND.AGRI.K2,45820.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2023,AG.LND.AGRI.K2,46070.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2022,AG.LND.AGRI.K2,46350.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2021,AG.LND.AGRI.K2,46590.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2020,AG.LND.AGRI.K2,46820.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2019,AG.LND.AGRI.K2,47150.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2018,AG.LND.AGRI.K2,47460.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2017,AG.LND.AGRI.K2,47780.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2016,AG.LND.AGRI.K2,48130.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2015,AG.LND.AGRI.K2,48460.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2014,AG.LND.AGRI.K2,48700.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2013,AG.LND.AGRI.K2,48920.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2012,AG.LND.AGRI.K2,49050.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2011,AG.LND.AGRI.K2,49190.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2010,AG.LND.AGRI.K2,49530.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2024,AG.LND.AGRI.K2,702083.9,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2023,AG.LND.AGRI.K2,702011.5,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2022,AG.LND.AGRI.K2,692693.2,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2021,AG.LND.AGRI.K2,683569.6,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2020,AG.LND.AGRI.K2,682091.1,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2019,AG.LND.AGRI.K2,684115.3,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2018,AG.LND.AGRI.K2,703759.1,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2017,AG.LND.AGRI.K2,703412.2,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2016,AG.LND.AGRI.K2,692003.7,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2015,AG.LND.AGRI.K2,680902.0,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2014,AG.LND.AGRI.K2,671013.2,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2013,AG.LND.AGRI.K2,663307.7,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2012,AG.LND.AGRI.K2,668232.9,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2011,AG.LND.AGRI.K2,670359.6,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2010,AG.LND.AGRI.K2,675681.3,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2023,AG.LND.AGRI.K2,10683685.495,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2022,AG.LND.AGRI.K2,10666087.655,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2021,AG.LND.AGRI.K2,10648673.004,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2020,AG.LND.AGRI.K2,10626209.34,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2019,AG.LND.AGRI.K2,10602312.017,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2018,AG.LND.AGRI.K2,10581759.509,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2017,AG.LND.AGRI.K2,10533890.917,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2016,AG.LND.AGRI.K2,10503827.678,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2015,AG.LND.AGRI.K2,10479914.102,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2014,AG.LND.AGRI.K2,10441789.528,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2013,AG.LND.AGRI.K2,10407993.234,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2012,AG.LND.AGRI.K2,10362508.808,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2011,AG.LND.AGRI.K2,8915985.764,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2010,AG.LND.AGRI.K2,8872324.151,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/AG.LND.AGRI.K2?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2024,SP.URB.TOTL.IN.ZS,92.1901718034531,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2023,SP.URB.TOTL.IN.ZS,92.0826903891473,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2022,SP.URB.TOTL.IN.ZS,91.9776532428406,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2021,SP.URB.TOTL.IN.ZS,91.8741049279527,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2020,SP.URB.TOTL.IN.ZS,91.7809926267889,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2019,SP.URB.TOTL.IN.ZS,91.7164207898107,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2018,SP.URB.TOTL.IN.ZS,91.6377318609728,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2017,SP.URB.TOTL.IN.ZS,91.5498419685883,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2016,SP.URB.TOTL.IN.ZS,91.4541254852142,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2015,SP.URB.TOTL.IN.ZS,91.3532644103625,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2014,SP.URB.TOTL.IN.ZS,91.2548945132333,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2013,SP.URB.TOTL.IN.ZS,91.1516595654317,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2012,SP.URB.TOTL.IN.ZS,91.0265277326652,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2011,SP.URB.TOTL.IN.ZS,90.8631654434251,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+JPN,Japan,2010,SP.URB.TOTL.IN.ZS,90.6228586840649,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2024,SP.URB.TOTL.IN.ZS,62.9755675573659,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2023,SP.URB.TOTL.IN.ZS,62.1746763155343,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2022,SP.URB.TOTL.IN.ZS,61.3727650622225,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2021,SP.URB.TOTL.IN.ZS,60.5698545383604,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2020,SP.URB.TOTL.IN.ZS,59.7659654848781,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2019,SP.URB.TOTL.IN.ZS,58.9611186427056,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2018,SP.URB.TOTL.IN.ZS,58.1553347527729,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2017,SP.URB.TOTL.IN.ZS,57.3486345560101,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2016,SP.URB.TOTL.IN.ZS,56.541038793347,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2015,SP.URB.TOTL.IN.ZS,55.7325682057138,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2014,SP.URB.TOTL.IN.ZS,54.9232435340404,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2013,SP.URB.TOTL.IN.ZS,54.1130855192568,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2012,SP.URB.TOTL.IN.ZS,53.302114902293,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2011,SP.URB.TOTL.IN.ZS,52.490352424079,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+NGA,Nigeria,2010,SP.URB.TOTL.IN.ZS,51.6778188255446,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2024,SP.URB.TOTL.IN.ZS,44.1495101463121,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2023,SP.URB.TOTL.IN.ZS,43.639562828921,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2022,SP.URB.TOTL.IN.ZS,43.1558281440802,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2021,SP.URB.TOTL.IN.ZS,42.6489634636483,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2020,SP.URB.TOTL.IN.ZS,42.1670568799491,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2019,SP.URB.TOTL.IN.ZS,41.7071031134135,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2018,SP.URB.TOTL.IN.ZS,41.2566428447246,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2017,SP.URB.TOTL.IN.ZS,40.7748446210958,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2016,SP.URB.TOTL.IN.ZS,40.3035222705197,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2015,SP.URB.TOTL.IN.ZS,39.8380952067264,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2014,SP.URB.TOTL.IN.ZS,39.3567243486427,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2013,SP.URB.TOTL.IN.ZS,38.8781029884112,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2012,SP.URB.TOTL.IN.ZS,38.4195200457817,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2011,SP.URB.TOTL.IN.ZS,37.9761873273848,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1
+SSF,Sub-Saharan Africa,2010,SP.URB.TOTL.IN.ZS,37.5326696254384,World Bank Open Data,https://api.worldbank.org/v2/country/NGA;SSF;JPN/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2010:2024&per_page=20000&page=1

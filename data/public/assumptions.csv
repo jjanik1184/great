@@ -1,0 +1,10 @@
+parameter,value,notes
+gdp_per_capita_annual_growth,0.015,"Scenario parameter, not an agency forecast: shared affluence growth"
+co2_intensity_annual_change,-0.01,"Scenario parameter, not an agency forecast: CO2 intensity path"
+energy_per_capita_annual_change,-0.004,"Scenario parameter, not an agency forecast: energy per person"
+water_per_capita_annual_change,-0.002,"Scenario parameter, not an agency forecast: water per person"
+land_per_capita_annual_change,-0.002,"Scenario parameter, not an agency forecast: agricultural land per person"
+horizon_years,30,Projection length in years after the baseline year
+clean_energy_transition_rate,0.008,Scenario policy lever: extra annual reduction in CO2 intensity
+technology_efficiency_annual_improvement,0.003,"Scenario policy lever: extra annual reduction in energy, water, and land intensity"
+urbanization_annual_shift,0.004,Scenario policy lever: annual change in urban population share

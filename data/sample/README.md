@@ -12,6 +12,9 @@ Use this folder to confirm that installation, validation, projections, reports, 
 | --- | --- |
 | `regions.csv` | Baseline population, affluence, and indicator intensities for three fictional regions |
 | `population_scenarios.csv` | Illustrative low, medium, and high annual population growth rates |
-| `assumptions.csv` | Shared illustrative affluence, intensity, and horizon parameters |
+| `assumptions.csv` | Shared illustrative affluence, intensity, policy, and horizon parameters |
+| `sensitivity.csv` | Illustrative low / central / high parameter bounds |
+
+`urban_share` on `regions.csv` is also illustrative. Policy and sensitivity values exist so the sample run can exercise the new levers; they are not estimated from agency data.
 
 Comment lines starting with `#` record the illustrative-data notice and are ignored by the loader.

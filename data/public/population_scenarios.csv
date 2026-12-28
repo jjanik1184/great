@@ -1,0 +1,10 @@
+region_id,scenario,annual_population_growth_rate,description
+NGA,low,0.01305088673055188,UN WPP 2024 Low variant implied CAGR for Nigeria
+NGA,medium,0.016142200623423975,UN WPP 2024 Medium variant implied CAGR for Nigeria
+NGA,high,0.019068732457593995,UN WPP 2024 High variant implied CAGR for Nigeria
+SSF,low,0.0165122934384605,UN WPP 2024 Low variant implied CAGR for Sub-Saharan Africa
+SSF,medium,0.019602955470955807,UN WPP 2024 Medium variant implied CAGR for Sub-Saharan Africa
+SSF,high,0.022531071023616178,UN WPP 2024 High variant implied CAGR for Sub-Saharan Africa
+JPN,low,-0.008952412997863313,UN WPP 2024 Low variant implied CAGR for Japan
+JPN,medium,-0.006288414643720652,UN WPP 2024 Medium variant implied CAGR for Japan
+JPN,high,-0.003833733138707718,UN WPP 2024 High variant implied CAGR for Japan
