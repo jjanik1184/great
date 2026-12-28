@@ -1,15 +1,6 @@
 # GREAT
 
-**GREAT (Global Resources, Ecology & Anthropogenic Trends)** is the population-growth and environmental-impact study in this repository. The Python package and CLI remain `popenv`, so existing commands such as `python -m popenv run` continue to work.
-
-This repository holds two independent projects:
-
-1. **GREAT** — a reproducible workflow that joins population-growth scenarios with environmental indicators.
-2. **Growth Bots for X + YouTube** — copy-paste Grok Bot teams for social-channel growth (preserved below).
-
----
-
-# GREAT (Global Resources, Ecology & Anthropogenic Trends)
+**GREAT (Global Resources, Ecology & Anthropogenic Trends)** is a reproducible population-growth and environmental-impact study. Source lives at [`jjanik1184/GREAT`](https://github.com/jjanik1184/GREAT). The Python package and CLI remain `popenv`, so existing commands such as `python -m popenv run` continue to work.
 
 GREAT bridges **population growth projections** and **environmental impact indicators** in an open, reproducible Python workflow. It loads CSV baselines, applies low / medium / high population scenarios, optional policy levers, and optional sensitivity bands, then writes tables, a Markdown report, and optional charts.
 
@@ -65,11 +56,7 @@ Shared affluence, intensity, and policy rates in that folder are scenario parame
 ├── app/dashboard.py            # Streamlit explorer
 ├── tests/
 ├── pyproject.toml
-├── requirements.txt
-├── bots/                       # Existing X growth-bot materials
-├── youtube/                    # Existing YouTube growth-bot materials
-├── config/                     # Existing bot profile config
-└── voice/                      # Existing voice notes
+└── requirements.txt
 ```
 
 Generated pipeline files are written to `outputs/` and are gitignored.
@@ -79,6 +66,8 @@ Generated pipeline files are written to `outputs/` and are gitignored.
 Python 3.10 or newer is required. GREAT is the project name; `popenv` is the Python package and CLI.
 
 ```bash
+git clone https://github.com/jjanik1184/GREAT.git
+cd GREAT
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
@@ -214,31 +203,3 @@ For each region and scenario, population compounds at the scenario growth rate. 
 ## License
 
 MIT. See [`LICENSE`](LICENSE). Contribution notes are in [`CONTRIBUTING.md`](CONTRIBUTING.md).
-
----
-
-# Growth Bots for X + YouTube
-
-Copy-paste **Grok Bot** teams that run daily/weekly growth machines for your social channels.  
-Not a guarantee of millions — a system for the inputs you control.
-
-| Surface | Folder | Team |
-| --- | --- | --- |
-| **X** | `bots/` | Growth Lead · Reply Hunter · Viral Writer · Scout |
-| **YouTube** | `youtube/` | YT Growth Lead · Packaging · Scriptwriter · YT Scout |
-
-## Start here
-
-1. **X:** read `bots/GROWTH.md` → `bots/SETUP.md`  
-2. **YouTube:** read `youtube/GROWTH.md` → `youtube/SETUP.md`  
-3. Create Bots in the [Grok Bot app](https://x.ai/bot) by pasting each profile  
-4. Fill `config/profile.json` (X) and `config/youtube.json` (YouTube)
-
-## Shared idea
-
-- Sharp **wedge / channel promise** first  
-- Specialist Bots, one job each  
-- Drafts free · **publishes need your approval**  
-- Routines only after one good manual cycle  
-
-Optional: when a YouTube video ships, ask the X War Room for a launch thread + reply angles.
