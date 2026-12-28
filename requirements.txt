@@ -1,0 +1,5 @@
+# Runtime
+matplotlib>=3.7
+
+# Tests
+pytest>=7.0

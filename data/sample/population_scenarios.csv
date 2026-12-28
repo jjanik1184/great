@@ -1,0 +1,7 @@
+# ILLUSTRATIVE EXAMPLE DATA — not real agency statistics.
+# Invented annual population growth rates for pipeline demonstration and testing only.
+# These are not UN World Population Prospects variant rates.
+scenario,annual_population_growth_rate,description
+low,0.003,Illustrative low population-growth path
+medium,0.007,Illustrative medium population-growth path
+high,0.012,Illustrative high population-growth path
